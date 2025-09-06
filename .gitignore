@@ -1,0 +1,14 @@
+# 依赖包（所有子项目的node_modules）
+**/node_modules/
+
+# 包管理锁文件（各子项目生成的锁文件）
+**/package-lock.json
+**/pnpm-lock.yaml
+**/yarn.lock
+
+# 前端构建产物（用户端和管理端的dist目录）
+frontend-user/frontend-user/
+frontend-admin/frontend-admin/
+
+# 后端上传文件（如用户上传的图片等）
+backend/public/uploads/

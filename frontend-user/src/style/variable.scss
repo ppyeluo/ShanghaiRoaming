@@ -1,0 +1,35 @@
+// 全局scss变量
+
+// 主色调
+$primary-color: #5bae23;
+// 补色（对比色）
+$complementary-color: #23a0ba;
+// 相似色（浅绿色）
+$light-green: #84c341;
+// 相似色（淡黄色绿色）
+$yellow-green: #9cd36b;
+// 三色搭配（橙色）
+$orange: #f79c42;
+// 三色搭配（紫色）
+$purple: #8e42f7;
+// 中性色（白色）
+$white: #ffffff;
+// 中性色（深灰色）
+$dark-gray: #4a4a4a;
+// 灰绿色（冷灰色）
+$gray-green: #7b7d7f;
+// 背景色：浅灰色
+$background-color: #f5f5f5;
+// 版心
+.w {
+  max-width: 100%; // 默认情况下，占满屏幕宽度
+  margin: 0 auto; // 居中显示
+
+  @media (min-width: 768px) {
+    max-width: 750px; // 当屏幕宽度大于 768px 时，版心最大宽度为 750px
+  }
+
+  @media (min-width: 1024px) {
+    max-width: 1200px; // 当屏幕宽度大于 1024px 时，版心最大宽度为 1200px
+  }
+}

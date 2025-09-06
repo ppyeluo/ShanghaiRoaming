@@ -1,0 +1,21 @@
+{
+  "name": "shanghai-roaming",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run start:frontend-user\" \"npm run start:frontend-admin\" \"npm run start:backend\"",
+    "start:frontend-user": "cd frontend-user && pnpm run dev",
+    "start:frontend-admin": "cd frontend-admin && pnpm run dev",
+    "start:backend": "cd backend && nodemon app.js",
+    "install:all": "concurrently \"npm run install:frontend-user\" \"npm run install:frontend-admin\" \"npm run install:backend\"",
+    "install:frontend-user": "cd frontend-user && pnpm install",
+    "install:frontend-admin": "cd frontend-admin && pnpm install",
+    "install:backend": "cd backend && pnpm install",
+    "build": "concurrently \"npm run build:frontend-user\" \"npm run build:frontend-admin\"",
+    "build:frontend-user": "cd frontend-user && pnpm run build",
+    "build:frontend-admin": "cd frontend-admin && pnpm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.1"
+  }
+}
